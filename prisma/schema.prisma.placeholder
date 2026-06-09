@@ -1,0 +1,20 @@
+// Future Prisma schema for AutoPrime Rentals & Motors.
+// Planned provider: PostgreSQL hosted with Supabase.
+
+// Future tables:
+// users
+// vehicles
+// vehicle_images
+// rental_bookings
+// sale_inquiries
+// products
+// product_categories
+// product_orders
+// product_order_items
+// contact_inquiries
+// branches
+// admins
+// payments
+// inventory_logs
+
+// This file is intentionally a placeholder for the static-first version.
